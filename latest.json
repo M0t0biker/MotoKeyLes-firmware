@@ -1,9 +1,9 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "board": "esp32-wroom-32e-n4-power-v1",
-  "file": "MotoKeyLes-1.0.10.bin",
-  "size": 1914304,
-  "sha256": "94d31b627940a38ed81884ee480d253f1dc39498ba6917a941fb4419eb8430b8",
-  "url": "https://github.com/M0t0biker/MotoKeyLes-firmware/releases/download/v1.0.10/MotoKeyLes-1.0.10.bin",
-  "release": "https://github.com/M0t0biker/MotoKeyLes-firmware/releases/tag/v1.0.10"
+  "file": "MotoKeyLes-1.0.11.bin",
+  "size": 1911424,
+  "sha256": "f117df3f908a9ff664d0f0d4be3da0365caa1916164f95dbe93d836219534e6c",
+  "url": "https://github.com/M0t0biker/MotoKeyLes-firmware/releases/download/v1.0.11/MotoKeyLes-1.0.11.bin",
+  "release": "https://github.com/M0t0biker/MotoKeyLes-firmware/releases/tag/v1.0.11"
 }
